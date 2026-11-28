@@ -1,0 +1,6 @@
+{
+  "name": "Cognitive Silicon & Cryptographic Bounds",
+  "description": "Interactive explorer connecting physical silicon, historical AI foundations, thermodynamic scaling, and ACD19 Figure 8 F8A/F8P cryptographic security reductions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
